@@ -19,15 +19,16 @@ latest_posts:
 > 
 > <div align="right"><small>— Samuel Ullman, ’Youth‘ </small></div>
 
-I'm a math graduate. I get excited about abstract nonsense.
+I'm Wee Lun. _Loo_ is my surname, and _Wee Lun_ is my given name. 
 
-My research interests lie in algebra, particularly homological algebra and representation theory.
+I'm currently a pure mathematics PhD candidate at the [School of Physical and Mathematical Sciences, Nanyang Technological Univeristy](https://www.ntu.edu.sg/spms). I get excited about abstract nonsense.
 
-Outside of mathematics, I'm into weight-lifting, movies, and speedcubing. Honestly, a lot of other things too. Pretty much anything can pull me in if I poke at it long enough.
+My research interests lie in algebra. I am currently investigating connections of representation theory and algebraic combinatorics. My other (sub)interests include homological algebra and category theory.
+
+Outside of mathematics, I'm into weight-lifting and movies. Honestly, a lot of other things too. Pretty much anything can pull me in if I poke at it long enough.
 
 This site is a place where I record my mathematical journey, ideas I encounter, and things I find worth exploring.
 
-#### Contact
-- Phone: +65 8501 8521
-- Email: lwlun23@gmail.com
+#### Contact Information
+- Email: wloo008 [at] e [dot] ntu [dot] edu [dot] sg
 - GitHub: [https://github.com/wee-lun](https://github.com/wee-lun)

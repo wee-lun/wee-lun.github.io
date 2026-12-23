@@ -3,10 +3,18 @@ cv:
     Interests:
       - name: Algebra
         icon: fa-solid fa-tag
-        keywords: "Homological Algebra, Representation Theory, Category Theory"
-
+        keywords: "Representation Theory, Homological Algebra, Category Theory, Algebraic Combinatorics"
 
     Education:
+      - institution: Nanyang Technological University
+        location: Singapore
+        area: Pure Mathematics
+        studyType: Doctor of Philosophy
+        start_date: 2027
+        end_date: 2031
+        highlights:
+          - Recipient of the Nanyang President's Graduate Scholarship (NPGS)
+
       - institution: Nanyang Technological University
         location: Singapore
         area: Mathematical Sciences specialized in pure mathematics
@@ -15,7 +23,7 @@ cv:
         end_date: 2026
         highlights:
           - Graduated in Honours (Highest Distinction)
-          - Asean Undergraduate Scholarship recipient.
+          - Recipient of the Asean Undergraduate Scholarship
           - GPA of 4.86/5.0
 
     Projects:
