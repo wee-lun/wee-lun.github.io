@@ -30,5 +30,6 @@ Outside of mathematics, I'm into weight-lifting and movies. Honestly, a lot of o
 This site is a place where I record my mathematical journey, ideas I encounter, and things I find worth exploring.
 
 #### Contact Information
-- Email: wloo008 [at] e [dot] ntu [dot] edu [dot] sg
+- Email: lwlun23 [at] gmail [dot] com
+- Linkedin: [linkedin.com/in/wee-lun-loo-9103a9458](linkedin.com/in/wee-lun-loo-9103a9458)
 - GitHub: [https://github.com/wee-lun](https://github.com/wee-lun)
