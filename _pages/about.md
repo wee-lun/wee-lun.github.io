@@ -21,7 +21,7 @@ latest_posts:
 
 I'm Wee Lun. _Loo_ is my surname, and _Wee Lun_ is my given name. 
 
-I'm currently a pure mathematics PhD candidate at the [School of Physical and Mathematical Sciences, Nanyang Technological Univeristy](https://www.ntu.edu.sg/spms). I get excited about abstract nonsense.
+I'm currently a pure mathematics doctoral student at the [School of Physical and Mathematical Sciences, Nanyang Technological Univeristy](https://www.ntu.edu.sg/spms). I get excited about abstract nonsense.
 
 My research interests lie in algebra. I am currently investigating connections of representation theory and algebraic combinatorics. My other (sub)interests include homological algebra and category theory.
 
