@@ -31,5 +31,5 @@ This site is a place where I record my mathematical journey, ideas I encounter, 
 
 #### Contact Information
 - Email: lwlun23 [at] gmail [dot] com
-- Linkedin: [linkedin.com/in/wee-lun-loo-9103a9458](linkedin.com/in/wee-lun-loo-9103a9458)
+- Linkedin: [www.linkedin.com/in/wee-lun-loo-9103a9458](www.linkedin.com/in/wee-lun-loo-9103a9458)
 - GitHub: [https://github.com/wee-lun](https://github.com/wee-lun)
